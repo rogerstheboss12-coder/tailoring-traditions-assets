@@ -1,5 +1,5 @@
 {
- "next": 74,
+ "next": 76,
  "log": [
   {
    "n": 1,
@@ -624,6 +624,23 @@
    "at": "2026-12-03T13:00:00Z",
    "story_id": "6b0e319096b3c445a8b2a863",
    "story_at": "2026-12-03T15:00:00Z"
+  },
+  {
+   "n": 75,
+   "file": "laurence-fellows-097.jpg",
+   "buffer_id": "6b0f89695cc14d2c86bc4525",
+   "at": "2026-12-03T23:00:00Z",
+   "tiktok_id": "6b0f896a4d8d8b8a7359adb9",
+   "story_id": "6b0f896b667b9591ec044b8c",
+   "story_at": "2026-12-04T01:00:00Z"
+  },
+  {
+   "n": 76,
+   "file": "leyendecker-037.jpg",
+   "buffer_id": "6b0f896a4d8d8b8a7359ad7e",
+   "at": "2026-12-04T13:00:00Z",
+   "story_id": "6b0f896b667b9591ec044bd8",
+   "story_at": "2026-12-04T15:00:00Z"
   }
  ],
  "tiktok_done": [
@@ -644,6 +661,7 @@
   "laurence-fellows-075.jpg",
   "laurence-fellows-084.jpg",
   "laurence-fellows-085.jpg",
+  "laurence-fellows-097.jpg",
   "laurence-fellows-103.jpg",
   "laurence-fellows-110.jpg",
   "laurence-fellows-118.jpg",
