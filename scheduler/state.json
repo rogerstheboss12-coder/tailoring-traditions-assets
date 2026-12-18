@@ -1,5 +1,5 @@
 {
- "next": 108,
+ "next": 109,
  "log": [
   {
    "n": 1,
@@ -913,6 +913,15 @@
    "at": "2026-12-20T13:00:00Z",
    "story_id": "6b24c624c0c7ba1de17be801",
    "story_at": "2026-12-20T15:00:00Z"
+  },
+  {
+   "n": 109,
+   "file": "leyendecker-067.jpg",
+   "buffer_id": "6b25af0754df89886e673fce",
+   "at": "2026-12-20T23:00:00Z",
+   "tiktok_id": "6b25af08a59049041a64adf8",
+   "story_id": "6b25af08bbeddcdd5050b903",
+   "story_at": "2026-12-21T01:00:00Z"
   }
  ],
  "tiktok_done": [
@@ -970,6 +979,7 @@
   "leyendecker-040.jpg",
   "leyendecker-042.jpg",
   "leyendecker-063.jpg",
-  "leyendecker-065.jpg"
+  "leyendecker-065.jpg",
+  "leyendecker-067.jpg"
  ]
 }
